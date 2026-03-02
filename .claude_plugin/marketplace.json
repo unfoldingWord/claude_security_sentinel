@@ -1,0 +1,13 @@
+{
+  "name": "security_sentinel",
+  "owner": {
+    "name": "unfoldingWord"
+  },
+  "description": "Multi-layered security enforcement for Python development",
+  "plugins": [
+    {
+      "name": "security_sentinel",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "plugin_name": "Security Sentinel",
+  "version": "1.0.0",
+  "description": "Multi-layered security enforcement for Python development.",
+  "runtime_hooks": ["pre-commit", "package-install", "code-review"],
+  "enforcement_levels": {
+    "malware": "BLOCK",
+    "vulnerability_severity_medium_plus": "BLOCK",
+    "confidence_high": "BLOCK",
+    "package_age_under_24h": "BLOCK"
+  }
+}
